@@ -2,7 +2,7 @@
 
 ## O que foi executado
 
-1. **Testes automatizados (`pytest`)** — 23 testes em `tests/`, cobrindo `acoustics`, `materials`, `experiment` e `analysis`. Log completo: `resultados/pytest_output.txt`.
+1. **Testes automatizados (`pytest`)** — testes em `tests/` (incl. `validation`, `demo_interactive`). Log completo: `resultados/pytest_output.txt`.
 
 2. **Script `scripts/gerar_resultados.py`** — Simulação completa (massa 50 g, três frequências, cinco repetições), exportação de CSV, texto de análise estatística e figuras PNG (backend não interativo).
 
@@ -14,7 +14,7 @@ Em `pearson_correlations`, após o `groupby`, a coluna agregada de densidade cha
 
 ## Leitura dos resultados numéricos (`resultados/analise_estatistica.txt`)
 
-- **Massa × amplitude:** correlação indefinida (massa fixa em todas as linhas), como esperado no protocolo “massa igual, material diferente”.
+- **Massa × amplitude:** **não aplicável** (massa fixa por desenho — variância nula); o `verdict` descreve isso como **controlo intencional**, não falha. A simulação é **coerência interna** do modelo; a **validação empírica** vem da comparação com dados reais (secção 8 do notebook, `src/validation.py`, CSV em `data/`).
 
 - **Densidade × amplitude** e **Z × amplitude:** correlações negativas significativas nesta rodada (valores em `analise_estatistica.txt`). Com massa fixa, materiais mais densos tendem a amostras mais finas; o modelo combina espessura, interfaces e atenuação, de modo que **impedância e densidade ajudam a explicar** a variação da amplitude transmitida, sem contradizer o papel da geometria da amostra.
 
@@ -26,6 +26,8 @@ Em `pearson_correlations`, após o `groupby`, a coluna agregada de densidade cha
 
 ## Artefatos em `resultados/`
 
+Índice detalhado: [`resultados/INDICE.md`](../resultados/INDICE.md). Síntese das descobertas (estatística, sensibilidade, validação): [`descobertas_consolidadas.md`](descobertas_consolidadas.md).
+
 | Arquivo | Conteúdo |
 |--------|----------|
 | `experimentacao_virtual.csv` | Tabela linha a linha da simulação |
@@ -35,6 +37,11 @@ Em `pearson_correlations`, após o `groupby`, a coluna agregada de densidade cha
 | `fig_*.png` | Barras, boxplots por frequência, onda 1D FD |
 | `pytest_output.txt` | Saída do pytest |
 | `artigo_cientifico_virtual_executado.ipynb` | Notebook executado de ponta a ponta |
+| `sensibilidade_eta.csv` / `sensibilidade_eta_resumo.*` | Análise ±20% em `eta` (`scripts/sensitivity_attenuation.py`) |
+
+## Normas e limites do modelo
+
+Ver [`docs/referencias_normas.md`](../docs/referencias_normas.md) (ISO 717, ISO 10140; aviso de que o código não reproduz ensaio normativo completo).
 
 ## Como repetir
 
@@ -44,6 +51,7 @@ Na raiz do projeto (com dependências instaladas):
 python3 -m pytest tests/ -v
 MPLBACKEND=Agg python3 scripts/gerar_resultados.py
 MPLBACKEND=Agg jupyter nbconvert --to notebook --execute notebooks/artigo_cientifico_virtual.ipynb --output-dir resultados --output artigo_cientifico_virtual_executado.ipynb
+python3 scripts/sensitivity_attenuation.py
 ```
 
 Em ambientes com Python “externally managed”, prefira um ambiente virtual (`python3 -m venv .venv`) quando `ensurepip`/pacote `python3-venv` estiver disponível.

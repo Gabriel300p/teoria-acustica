@@ -1,2 +1,38 @@
-.........................                                                [100%]
-25 passed in 0.93s
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/gabriel/projetos/pesquisas/teoria-acustica
+plugins: anyio-4.13.0
+collecting ... collected 29 items
+
+tests/test_acoustics.py::test_acoustic_impedance_air_order_of_magnitude PASSED [  3%]
+tests/test_acoustics.py::test_power_transmission_symmetric PASSED        [  6%]
+tests/test_acoustics.py::test_power_transmission_zero_if_one_Z_zero PASSED [ 10%]
+tests/test_acoustics.py::test_pressure_reflection_at_matched_impedance PASSED [ 13%]
+tests/test_acoustics.py::test_pressure_transmission_at_interface PASSED  [ 17%]
+tests/test_acoustics.py::test_frequency_scale_attenuation_increases_with_freq PASSED [ 20%]
+tests/test_acoustics.py::test_amplitude_through_slab_positive PASSED     [ 24%]
+tests/test_acoustics.py::test_energy_proxy PASSED                        [ 27%]
+tests/test_acoustics.py::test_wave_equation_1d_fd_shape_and_stability PASSED [ 31%]
+tests/test_acoustics.py::test_wave_equation_raises_if_too_few_points PASSED [ 34%]
+tests/test_analysis.py::test_summarize_by_material PASSED                [ 37%]
+tests/test_analysis.py::test_anova_detects_difference PASSED             [ 41%]
+tests/test_analysis.py::test_verdict_structure PASSED                    [ 44%]
+tests/test_analysis.py::test_coefficient_of_variation PASSED             [ 48%]
+tests/test_analysis.py::test_pearson_mass_nan_when_constant PASSED       [ 51%]
+tests/test_demo_interactive.py::test_transmission_table_shape_and_constant_mass PASSED [ 55%]
+tests/test_demo_interactive.py::test_transmission_table_amplitudes_finite PASSED [ 58%]
+tests/test_demo_interactive.py::test_eta_scale_changes_amplitude PASSED  [ 62%]
+tests/test_experiment.py::test_run_virtual_experiment_columns_and_rng PASSED [ 65%]
+tests/test_experiment.py::test_same_mass_across_materials PASSED         [ 68%]
+tests/test_materials.py::test_get_material_air PASSED                    [ 72%]
+tests/test_materials.py::test_unknown_material_raises PASSED             [ 75%]
+tests/test_materials.py::test_sample_thickness_inverse_density PASSED    [ 79%]
+tests/test_materials.py::test_sample_thickness_invalid_area PASSED       [ 82%]
+tests/test_materials.py::test_materials_for_experiment_default_order PASSED [ 86%]
+tests/test_materials.py::test_list_material_keys_excludes_air PASSED     [ 89%]
+tests/test_validation.py::test_aggregate_simulated_matches_groupby PASSED [ 93%]
+tests/test_validation.py::test_spearman_perfect_correlation PASSED       [ 96%]
+tests/test_validation.py::test_load_arduino_csv_roundtrip PASSED         [100%]
+
+============================== 29 passed in 0.90s ==============================

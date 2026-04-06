@@ -11,6 +11,7 @@ def test_transmission_table_shape_and_constant_mass():
         material_keys=["isopor", "aluminio"],
     )
     assert len(df) == 4
+    assert "material_key" in df.columns
     assert set(df["freq_hz"].unique()) == {500.0, 1000.0}
     assert (df["espessura_mm"] > 0).all()
     # Isopor mais espesso que alumínio para mesma massa
@@ -22,3 +23,12 @@ def test_transmission_table_shape_and_constant_mass():
 def test_transmission_table_amplitudes_finite():
     df = transmission_table(50.0, 100.0, [1000.0])
     assert np.all(np.isfinite(df["amplitude_pressao_norm"].values))
+
+
+def test_eta_scale_changes_amplitude():
+    d0 = transmission_table(50.0, 100.0, [1000.0], material_keys=["papel"], eta_scale=1.0)
+    d1 = transmission_table(50.0, 100.0, [1000.0], material_keys=["papel"], eta_scale=1.2)
+    assert not np.allclose(
+        d0["amplitude_pressao_norm"].values,
+        d1["amplitude_pressao_norm"].values,
+    )

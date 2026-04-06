@@ -1,0 +1,8 @@
+Sensibilidade: eta_np_per_m multiplicado por 0.8, 1.0, 1.2
+ANOVA e CV das amplitudes médias entre materiais (todas as freq. agregadas no CV via médias por material).
+
+  eta_scale=0.8: ANOVA F=4.111, p=0.001239, CV=1.1524
+  eta_scale=1.0: ANOVA F=4.34, p=0.0008435, CV=1.0030
+  eta_scale=1.2: ANOVA F=5.753, p=9.576e-05, CV=0.9522
+
+Interpretação: se rankings e significância ANOVA permanecem qualitativamente iguais, a conclusão qualitativa é robusta a ±20% na atenuação fenomenológica.

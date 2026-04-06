@@ -124,7 +124,8 @@ def verdict(
     lines = []
     if np.isnan(r_mass):
         lines.append(
-            "Correlação massa × amplitude: indefinida (massa constante em todas as amostras — variância nula)."
+            "Correlação massa × amplitude: não aplicável (massa constante por desenho experimental — variância nula; "
+            "controle intencional para isolar material/impedância, não uma falha de dados)."
         )
     else:
         lines.append(
