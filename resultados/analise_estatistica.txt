@@ -1,0 +1,16 @@
+=== Correlações (Pearson) ===
+  massa_vs_amplitude: r=nan, p=nan
+  Z_vs_amplitude: r=-0.5146652921111551, p=0.0008018929211934097
+  rho_vs_amplitude: r=-0.45678177544463455, p=0.003465475421271758
+
+ANOVA: F=30.99911664512449, p=8.726884335218817e-38
+
+=== Veredito (texto) ===
+Correlação massa × amplitude: indefinida (massa constante em todas as amostras — variância nula).
+Correlação densidade × amplitude: r = -0.4568, p = 0.003465 (massa fixa implica espessura diferente; densidade ainda varia entre materiais).
+Correlação Z × amplitude: r = -0.5147, p = 0.0008019 (impedância acústica explica parte da variação da transmissão).
+ANOVA entre materiais: F = 30.9991, p = 8.727e-38.
+Coeficiente de variação das amplitudes médias entre materiais: CV = 1.0019.
+
+=== Conclusão ===
+Os dados simulados sustentam que, com massa gravitacional igual entre amostras, a transmissão acústica varia significativamente entre materiais — a resposta vibracional não é determinada apenas pela massa.

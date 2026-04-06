@@ -1,0 +1,5 @@
+Cada massa transmite uma quantidade de som e vibração não proporcional a sua massa gravitacional. Entretanto, pode ser atraída por uma força tão forte quanto.
+
+A capacidade de um corpo de vibrar, ressoar ou transmitir perturbações não é proporcional à sua massa gravitacional; mesmo assim, ele continua sujeito a forças intensas de atração.
+
+Eu estava pensando aqui, eu estava treinando basquete e eu comprei uma bola de tênis, e aí eu percebi que talvez também a gente está esquecendo de algo, não esquecendo, mas tem uma outra parte da questão entre o atrito entre duas massas, né? Se eu bato no mesmo chão uma bola de basquete e uma bola de tênis, o barulho e a vibração que vai fazer vai ser maior por causa da massa de cada um, mas não quer dizer que as ondas gravitacionais de cada um sejam definidas por isso. Esse é só o atrito, que aí sim, a massa gravitacional de cada objeto vai fazer essa onda maior ou menor. Essa é uma hipótese, tá?
